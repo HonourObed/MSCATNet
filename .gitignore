@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Datasets, weights, and experiment outputs
+data/*/
+!data/__init__.py
+!data/dataset.py
+external/
+model/
+runs/
+*.pt
+*.pth
+*.npz
+*.zip
